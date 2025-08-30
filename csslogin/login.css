@@ -1,0 +1,158 @@
+body{
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: right;
+    min-height: 100vh;
+    font-size: 30px;
+    background-image: url(../imagem/kv3o721sr2u51.png);
+    background-position: bottom;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+
+
+::placeholder{
+  font-size: 15px;
+   color: white;
+   padding-left: 13px;
+}
+
+
+img {
+  width: 800px; 
+  margin-right: 200px;
+  height: 100%;
+}
+
+.login{
+    margin-right: 250px;
+    background-color: rgb(3, 45, 154);
+    width: 600px;
+    height: 600px;
+    border: 2px solid rgb(3, 45, 154);
+    border-radius: 20px;
+    color: white;
+    background-position: bottom;
+}
+
+
+.input-login{
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 30px 0px;
+}
+.input-login input{
+   font-weight: 500;
+    padding-left: 20px;
+    font-size: 16px;
+    color: white;
+    margin-left: 50px;
+    width: 485px;
+    height: 100%;
+    border-radius: 20px ;
+    border-color: transparent;
+    background-color: rgb(47, 111, 150);
+}
+  
+.input-passoword{
+  position: relative;
+  width: 100%;
+  height: 50px;
+}
+
+.input-passoword input{
+    font-weight: 500;
+    padding-left: 20px;
+    color: white;
+    background-color: rgb(47, 111, 150);
+    font-size: 16px;
+    margin-left: 50px;
+    width: 485px;
+    height: 100%;
+    border-radius: 20px ;
+    box-shadow: black;
+    border-color: transparent;
+}
+
+h1{
+  margin-top: 100px;
+color: #ffffff;
+margin-bottom: 70px;
+font-size: 50px;
+text-align: center;
+}
+
+p{
+color: #ffffff;
+
+}
+
+
+label{
+color: #f9f9f9;
+  
+
+}
+
+.button-login button{
+  margin-left: 50px;
+   width: 508px;
+   height: 50px;
+   margin-top: 10px;
+   border-radius: 40px;
+   border-color: transparent;
+   font-weight: 800;
+   letter-spacing: 2px;
+   cursor: pointer;
+   color: rgb(13, 0, 45);
+   background-color: rgb(6, 134, 198);
+}
+
+.button-login button:hover{
+   background-color: rgb(188, 184, 184);
+   transition: 0.3s;
+}
+
+.check-box{
+  margin-left: 50px;
+  font-size: 20px;
+  margin-top: 40px;
+}
+
+input[type="checkbox"] {
+   width: 18px;
+   height: 18px;
+}
+
+
+
+
+
+.input quadrado{
+  font-size: 40px;
+}
+
+.bx{
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+  position: absolute;
+  right: 50px;
+  bottom: 10px;
+}
+
+
+
+.Esqueceusenha{
+  margin-left: 55px;
+   font-size: 20px;
+   
+}
+
+.Esqueceusenha a{
+  color: rgb(5, 237, 214);
+}
